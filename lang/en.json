@@ -1,0 +1,237 @@
+{
+  "DICE_TAVERN": {
+    "Title": "Liar's Dice",
+    "Shout": "Liar!",
+    "Seat": {
+      "Out": "out",
+      "Offline": "offline",
+      "GmTag": "Sleight {sleight} · pass. Perc. {passive}",
+      "Expelled": "thrown out"
+    },
+    "Plate": {
+      "Winner": "Winner",
+      "Found": "Bid {count} × {face} · found",
+      "BidBy": "{name} bids",
+      "NoBids": "No bids yet",
+      "Turn": "{name} to play",
+      "Lobby": "Waiting for the game to start"
+    },
+    "Bar": {
+      "Less": "Fewer",
+      "More": "More",
+      "Bid": "Bid",
+      "Challenge": "Liar!",
+      "HintPeek": "Pick an opponent's cup…",
+      "HintSwap": "Pick one of your dice to swap…",
+      "HintTurn": "{name} is thinking…",
+      "HintInvalid": "Bid more dice or a higher face",
+      "HintActAs": "You play for: {name}",
+      "Cancel": "Cancel",
+      "CheatPeek": "Cheat: peek under a cup",
+      "CheatSwap": "Cheat: swap one of your dice",
+      "Revealed": "The cups are up.",
+      "NextRound": "Next round",
+      "PlayAgain": "Play again",
+      "Close": "Close table"
+    },
+    "Log": {
+      "Empty": "Nothing has happened yet",
+      "round": "Round {round}, {name} to play.",
+      "winner": "Winner: {name}",
+      "bid": "{name}: “{count} × {face}”",
+      "reveal": "{challenger}: “Liar!” Under the cups {found} × {face} (needed {need}) — {loser} loses a die.",
+      "out": "{name} is out.",
+      "cheat": "{name} is up to something under the table ({kind}).",
+      "cheatUnnoticed": "GM: {name} was not noticed.",
+      "caught": "GM: {name} was caught ({kind}) → {penalty}"
+    },
+    "Tabs": {
+      "Rules": "Rules",
+      "Cheat": "Cheating"
+    },
+    "Skill": {
+      "prc": "Perception",
+      "slt": "Sleight of Hand"
+    },
+    "Penalty": {
+      "loseDie": "Loses a die",
+      "rejectBid": "Bid is void",
+      "expel": "Thrown out of the game",
+      "warn": "Warning"
+    },
+    "Card": {
+      "Empty": "All quiet. When a player cheats, a card will appear here.",
+      "Kind": {
+        "peek": "Peek",
+        "swap": "Swap a die"
+      },
+      "PeekText": "{name} peeks under the cup of {target}",
+      "SwapText": "{name}: die #{index} {before} → {after}",
+      "Roll": "{skill} check: **{roll}**",
+      "Passives": "Passive Perception: {list}",
+      "Likely": "Probably noticed",
+      "Unlikely": "Probably not noticed",
+      "Stale": "previous round",
+      "Caught": "Noticed",
+      "NotCaught": "Not noticed",
+      "ResultCaught": "Noticed → {penalty}",
+      "ResultMissed": "Not noticed",
+      "PeekDie": "Die #{index}: {value}",
+      "Show": "Show the value",
+      "Hide": "Don't show",
+      "Shown": "Value shown to the player",
+      "NotShown": "Value not shown"
+    },
+    "Rules": {
+      "Goal": {
+        "H": "Goal",
+        "P": "Everyone starts with **{count}** dice under a cup. Be **the last one with dice left**."
+      },
+      "Round": {
+        "H": "A round",
+        "L1": "Everyone rolls under their cup and looks at **their own dice only**.",
+        "L2": "The first player makes a bid: **how many** dice of **which face** are on the table *among everyone*.",
+        "L3": "Play goes clockwise. The next player either **raises** the bid or calls **“Liar!”**.",
+        "Example": "“**4 ×** {die}” means “at least four threes among all of us”"
+      },
+      "Raise": {
+        "H": "How to raise",
+        "More": "**More dice** of any face: {a} → {b}",
+        "Higher": "or **as many** dice with a **higher face**: {a} → {b}"
+      },
+      "Challenge": {
+        "H": "“Liar!”",
+        "P": "The cups come up and the dice are counted.",
+        "Met": "The bid **holds** (that many dice or more) → **the challenger loses a die**.",
+        "Failed": "The bid **fails** → **the bidder loses a die**.",
+        "Next": "Whoever lost a die starts the next round. No dice left means you are out."
+      },
+      "Tip": {
+        "H": "Tip",
+        "P": "You know your own dice, not anyone else's. Each of their dice shows the face you need about one time in six. Bluff, but wisely."
+      },
+      "Cheat": {
+        "H": "Cheating",
+        "Peek": "**Peek** under an opponent's cup: a Perception check. The GM decides whether to show you what you saw.",
+        "Swap": "**Swap** one of your own dice: a Sleight of Hand check.",
+        "P": "You roll the check yourself in the system's dialog (advantage, disadvantage, bonus); nothing goes to chat. Only the GM sees the result and compares it with the opponents' passive Perception. **The GM decides whether you were noticed**, and picks the penalty: losing a die, a void bid, being thrown out of the game, or just a warning."
+      },
+      "GmNote": "**For the GM:** you see every die and every cheating card. Players do not know whether they were noticed until you decide."
+    },
+    "Lobby": {
+      "Title": "Who sits at the table",
+      "Empty": "Nobody at the table yet.",
+      "AddNpc": "Add NPC",
+      "Add": "Add",
+      "Up": "Move up",
+      "Down": "Move down",
+      "Remove": "Remove",
+      "Dice": "Dice each",
+      "Cheating": "Cheating allowed",
+      "Start": "Start",
+      "MinSeats": "At least two seats are needed",
+      "Sit": "Take a seat",
+      "Character": "Character",
+      "NoCharacter": "You need a character you own to take a seat.",
+      "Seated": "You are at the table. Waiting for the GM to start.",
+      "Spectator": "The GM is gathering a table.",
+      "DropHint": "Drag an actor from the Actors sidebar onto this window to seat them.",
+      "Npc": "NPC",
+      "Controller": "Controlled by",
+      "AssignNpc": "— NPC (GM) —",
+      "Close": "Close table",
+      "Spectators": "Allow spectators"
+    },
+    "Window": {
+      "Rules": "Rules",
+      "CloseTable": "Close table",
+      "CloseConfirm": "Close the table? The current game will be lost."
+    },
+    "Control": {
+      "Tavern": "Tavern"
+    },
+    "Keybinding": {
+      "Toggle": "Open the tavern table"
+    },
+    "Settings": {
+      "tavernName": {
+        "Name": "Tavern name",
+        "Hint": "Window title of the table. Empty: “Liar's Dice”."
+      },
+      "diceCount": {
+        "Name": "Dice per seat",
+        "Hint": "How many dice each seat gets at the start."
+      },
+      "cheating": {
+        "Name": "Cheating",
+        "Hint": "Players may peek and swap dice with skill checks judged by the GM."
+      },
+      "playersSeeLog": {
+        "Name": "Players see the log",
+        "Hint": "Show the event log line to players."
+      },
+      "allowSpectators": {
+        "Name": "Allow spectators",
+        "Hint": "Players without a seat can watch a running game (no hidden dice, no cheating cards). Off: once the game starts only seated players and the GM see the table."
+      }
+    },
+    "Notify": {
+      "Invite": "The GM has opened the tavern table. Take a seat!",
+      "NoTable": "No table is open. Only the GM can open one.",
+      "NotActiveGm": "Only the active GM can host the table.",
+      "GmGone": "The GM is unavailable. The table is closed.",
+      "Closed": "The table is closed.",
+      "NotActor": "Only world actors can be seated.",
+      "Started": "The game has started, all seats are taken."
+    },
+    "Error": {
+      "unknown-action": "Unknown action.",
+      "not-gm": "Only the GM can do that.",
+      "not-lobby": "The game has already started.",
+      "no-actor": "A character is required to take a seat.",
+      "duplicate-actor": "This character is already at the table.",
+      "no-user": "Unknown user.",
+      "already-seated": "You are already at the table.",
+      "no-seat": "No such seat.",
+      "bad-move": "The seat cannot be moved further.",
+      "bad-dice-count": "Dice count must be from 1 to 20.",
+      "already-started": "The game is already running.",
+      "min-seats": "At least two seats are needed to start.",
+      "not-revealed": "The cups are not up yet.",
+      "not-bidding": "Bidding is not open right now.",
+      "not-your-turn": "It is not your turn.",
+      "challenge-only": "Your bid is not accepted: you may only call “Liar!”.",
+      "bad-bid": "Invalid bid.",
+      "too-many-dice": "There are not that many dice on the table.",
+      "bid-not-higher": "Bid more dice or a higher face.",
+      "no-bid": "There is no bid to challenge.",
+      "cheating-disabled": "Cheating is turned off at this table.",
+      "no-roll": "The check was not rolled.",
+      "bad-target": "Pick an opponent who still has dice.",
+      "bad-die": "Pick one of your dice.",
+      "bad-cheat": "Unknown trick.",
+      "no-card": "No such cheating card.",
+      "already-resolved": "This card is already resolved.",
+      "bad-penalty": "Pick a penalty.",
+      "not-controllable": "This seat belongs to a player who is online.",
+      "not-seated": "You are not at the table.",
+      "seat-out": "You are out of the game.",
+      "forbidden": "This action is not allowed.",
+      "not-owner": "You do not own this character.",
+      "roll-failed": "The skill check failed to roll.",
+      "no-table": "The table is closed.",
+      "user-seated": "This user already has a seat.",
+      "bad-action": "Malformed action.",
+      "no-gm": "The GM is not available.",
+      "bad-roll": "Invalid check result.",
+      "not-peek": "This is not a peek card.",
+      "already-shown": "Showing the value is already decided.",
+      "stale-card": "This card's round is over.",
+      "Generic": "Action rejected ({code})."
+    },
+    "Peek": {
+      "Pending": "The GM decides…",
+      "Nothing": "Couldn't make anything out"
+    }
+  }
+}
